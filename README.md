@@ -217,13 +217,15 @@ Below are screenshots documenting compilation, deployment, state changes, and se
 
 ### 1️⃣ Contract Compilation
 
-![Contract Compilation](./images/CounterVaultCompile.png)
+![Contract Compilation](./images/counterVaultDeployinRemix.png)
 
 ---
 
-### 2️⃣ Deployment (VS Code / Foundry)
+### 2️⃣ Deployment (VS Code vs Remmix / Foundry)
 
-![Deploying via VS Code](./images/countervaultdeployingvscode.png)
+![Deploying via VS Code](./images/countervaultdeployinvscode.png)
+![Deploying via Remix](./images/deploythroughremix.png)
+![Sign via MetaMask](./images/signmetamask.png)
 
 ---
 
